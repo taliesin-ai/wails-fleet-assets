@@ -1,0 +1,1 @@
+Public asset hosting for wails-fleet automation comments.
